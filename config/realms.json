@@ -1,0 +1,37 @@
+{
+  "app_title": "BrainGrid",
+  "realms": {
+    "world_pulse": {
+      "label": "World Pulse",
+      "icon": "\ud83c\udf10",
+      "color": "#2563EB"
+    },
+    "number_forge": {
+      "label": "Number Forge",
+      "icon": "\u26a1",
+      "color": "#D97706"
+    },
+    "logic_lab": {
+      "label": "Logic Lab",
+      "icon": "\ud83e\udde9",
+      "color": "#7C3AED"
+    },
+    "word_craft": {
+      "label": "Word Craft",
+      "icon": "\u2712\ufe0f",
+      "color": "#059669"
+    }
+  },
+  "ranks": [
+    "Rookie",
+    "Scout",
+    "Tactician",
+    "Strategist",
+    "Grandmaster"
+  ],
+  "xp_per_correct": 20,
+  "streak_bonus_step": 3,
+  "wrong_penalty_ratio": 0.25,
+  "daily_goal": 20,
+  "daily_drop_xp": 5
+}

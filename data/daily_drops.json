@@ -1,0 +1,70 @@
+[
+  {
+    "id": "drop-fpi-1",
+    "title": "Foreign Portfolio Investor Disclosure Rules",
+    "category": "FPI",
+    "source": "Cached Intel",
+    "url": "https://www.sebi.gov.in/legal/circulars.html",
+    "summary": "Updated transparency thresholds help desks track beneficial ownership across cross-border mandates.",
+    "why_it_matters": "Opaque nominee structures create compliance and settlement delays during volatility.",
+    "exam_angle": "Know how granular disclosures differ from standard FPI reporting timelines.",
+    "spot_question": "What is the primary goal of tighter FPI disclosure thresholds?",
+    "spot_options": [
+      "Track beneficial ownership",
+      "Eliminate FX hedging",
+      "Ban ETFs"
+    ],
+    "spot_answer": 0
+  },
+  {
+    "id": "drop-enf-1",
+    "title": "Faster Settlement & Trade Surveillance Alerts",
+    "category": "Enforcement",
+    "source": "Cached Intel",
+    "url": "https://www.sebi.gov.in/enforcement/orders.html",
+    "summary": "Automated anomaly flags shorten investigation loops on unusual order-book spoofing.",
+    "why_it_matters": "Faster detection protects retail order books and lowers systemic counterparty risk.",
+    "exam_angle": "Link real-time surveillance directly to market integrity and investor protection.",
+    "spot_question": "Which risk do automated trade alerts primarily curb?",
+    "spot_options": [
+      "Order-book manipulation",
+      "Paper currency printing",
+      "Tax filing delays"
+    ],
+    "spot_answer": 0
+  },
+  {
+    "id": "drop-reg-1",
+    "title": "ESG Rating Provider Code of Conduct",
+    "category": "Regulations",
+    "source": "Cached Intel",
+    "url": "",
+    "summary": "Methodology disclosures aim to make sustainability scores comparable across issuers.",
+    "why_it_matters": "Clearer weights prevent greenwashing when allocating capital to transition themes.",
+    "exam_angle": "Expect questions on conflict-of-interest walls and methodology transparency.",
+    "spot_question": "Why does methodology disclosure matter for ESG scores?",
+    "spot_options": [
+      "Improves comparability",
+      "Fixes coupon rates",
+      "Replaces audits"
+    ],
+    "spot_answer": 0
+  },
+  {
+    "id": "drop-ops-1",
+    "title": "T+0 Optional Settlement Liquidity Check",
+    "category": "Market Ops",
+    "source": "Cached Intel",
+    "url": "https://www.sebi.gov.in/media-and-notifications/press-releases.html",
+    "summary": "Parallel settlement rails let liquidity providers test same-day funding efficiency.",
+    "why_it_matters": "Reduces intraday settlement exposure while keeping core liquidity pooled.",
+    "exam_angle": "Contrast T+0 optional tracks against standard rolling settlement cycles.",
+    "spot_question": "What does an optional T+0 rail mainly test?",
+    "spot_options": [
+      "Same-day funding efficiency",
+      "Delisting rules",
+      "IPO lock-ins"
+    ],
+    "spot_answer": 0
+  }
+]
